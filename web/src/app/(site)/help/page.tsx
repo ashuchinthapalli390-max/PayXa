@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import PageHero from "@/components/ui/PageHero";
 import Scene from "@/components/three/Scene";
-import FAQ, { faqs } from "@/components/home/FAQ";
+import FAQ from "@/components/home/FAQ";
+import { faqs } from "@/lib/faqs";
 import HelpTopics from "@/components/help/HelpTopics";
 import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
