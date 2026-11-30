@@ -43,7 +43,7 @@ export const metadata: Metadata = {
     description: site.description,
     images: [
       {
-        url: `${site.url}/brand/payxa-lockup.png`,
+        url: site.ogImageUrl,
         width: 1200,
         height: 630,
         alt: "PayXa — UPI Payment Automation for Indian Businesses",
@@ -54,7 +54,26 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: site.title,
     description: site.description,
-    images: [`${site.url}/brand/payxa-lockup.png`],
+    images: [site.ogImageUrl],
+  },
+  keywords: [
+    "PayXa",
+    "payxa.in",
+    "UPI payment automation",
+    "UPI checkout",
+    "UPI payment links",
+    "UPI QR payments",
+    "UPI payment alerts",
+    "merchant payment reconciliation",
+    "UPI payment gateway alternative India",
+    "CodeXa Agency",
+  ],
+  // Google Search Console / Bing Webmaster ownership tokens, set in Vercel env (no redeploy of code needed).
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION
+      ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION }
+      : undefined,
   },
   icons: {
     icon: [
@@ -76,7 +95,7 @@ export default function RootLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en-IN">
       <head>
         <GlobalJsonLd />
       </head>

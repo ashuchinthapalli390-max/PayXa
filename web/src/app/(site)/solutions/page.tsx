@@ -10,7 +10,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "PayXa Solutions — Built for Indian Commerce",
+  title: { absolute: "PayXa Solutions — Built for Indian Commerce" },
   description:
     "Tailored UPI payment workflows for D2C brands, online courses, retail counters, cafés, freelancers, agencies, and event organizers.",
   alternates: { canonical: `${site.url}/solutions` },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "PayXa Solutions — Built for How India Gets Paid",
     description: "UPI automation for D2C brands, retail counters, online courses, and agencies.",
     url: `${site.url}/solutions`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Solutions" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Solutions" }],
   },
 };
 

@@ -31,14 +31,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!p) return { title: "Product" };
   const cleanTitle = p.eyebrow.replace("Product · ", "");
   return {
-    title: `${cleanTitle} — PayXa UPI Payment Suite`,
+    title: { absolute: `${cleanTitle} — PayXa UPI Payment Suite` },
     description: p.description,
     alternates: { canonical: `${site.url}/products/${slug}` },
     openGraph: {
       title: `${cleanTitle} — PayXa`,
       description: p.description,
       url: `${site.url}/products/${slug}`,
-      images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: cleanTitle }],
+      images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: cleanTitle }],
     },
   };
 }

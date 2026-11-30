@@ -51,14 +51,14 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const d = docs[slug];
   const pageTitle = d?.title ?? "Legal Documentation";
   return {
-    title: `${pageTitle} — PayXa`,
+    title: { absolute: `${pageTitle} — PayXa` },
     description: `Official PayXa ${pageTitle.toLowerCase()}. Direct payment automation technology terms, privacy, and permissions.`,
     alternates: { canonical: `${site.url}/legal/${slug}` },
     openGraph: {
       title: `${pageTitle} — PayXa`,
       description: `Official PayXa ${pageTitle.toLowerCase()}.`,
       url: `${site.url}/legal/${slug}`,
-      images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: pageTitle }],
+      images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: pageTitle }],
     },
   };
 }

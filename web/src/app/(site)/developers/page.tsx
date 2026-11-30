@@ -15,7 +15,7 @@ import { endpoints, highlight, webhookEvents, webhookSample } from "@/lib/code";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "PayXa Developer Platform — REST APIs, SDKs & Webhooks",
+  title: { absolute: "PayXa Developer Platform — REST APIs, SDKs & Webhooks" },
   description:
     "Integrate PayXa UPI checkout into your web and mobile applications. REST API, JavaScript SDK, idempotent order creation, and HMAC-SHA256 signed webhooks.",
   alternates: { canonical: `${site.url}/developers` },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     title: "PayXa Developer Platform — REST APIs, SDKs & Webhooks",
     description: "Build on PayXa with REST APIs, JavaScript SDK, and signed webhooks.",
     url: `${site.url}/developers`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Developer Platform" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Developer Platform" }],
   },
 };
 

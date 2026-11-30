@@ -8,7 +8,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "PayXa Security & Direct UPI Architecture",
+  title: { absolute: "PayXa Security & Direct UPI Architecture" },
   description:
     "How PayXa handles device permissions, direct account fund flow, HMAC-SHA256 tokens, and server-authoritative payment verification in plain language.",
   alternates: { canonical: `${site.url}/security` },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "PayXa Security & Direct UPI Architecture",
     description: "Permissions, privacy, direct-to-merchant payment security, and data handling at PayXa.",
     url: `${site.url}/security`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Security" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Security" }],
   },
 };
 

@@ -12,7 +12,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Download PayXa Merchant Android App (APK)",
+  title: { absolute: "Download PayXa Merchant Android App (APK)" },
   description:
     "Official download for the PayXa Merchant Android application. Receive instant Payment Started push alerts, pair cashiers, and detect supported UPI credit alerts.",
   alternates: { canonical: `${site.url}/download` },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     title: "Download PayXa Merchant Android Companion App",
     description: "Official APK download for PayXa Merchant: payment alerts, pairing, and live credit tracking.",
     url: `${site.url}/download`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Merchant App" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Merchant App" }],
   },
 };
 
@@ -37,23 +37,28 @@ const permissions = [
 export default function DownloadPage() {
   const appSchema = {
     "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
+    "@type": "MobileApplication",
+    "@id": `${site.url}/#merchant-app`,
     name: "PayXa Merchant",
-    operatingSystem: "Android 8.0 and above",
+    description:
+      "Official PayXa Merchant Android app: pairs with the PayXa dashboard, alerts the merchant when a UPI checkout starts and detects supported incoming UPI credit alerts.",
+    url: `${site.url}/download`,
+    image: site.ogImageUrl,
+    operatingSystem: "Android 10 and above",
     applicationCategory: "BusinessApplication",
     softwareVersion: merchantApp.version,
+    datePublished: merchantApp.releasedOn,
     fileSize: `${merchantAppSizeMb}MB`,
     downloadUrl: `${site.url}/download/android`,
+    installUrl: `${site.url}/download/android`,
+    releaseNotes: merchantApp.releaseNotesUrl,
     offers: {
       "@type": "Offer",
       price: "0",
       priceCurrency: "INR",
     },
-    author: {
-      "@type": "Organization",
-      name: "PayXa",
-      url: site.url,
-    },
+    author: { "@id": `${site.url}/#organization` },
+    publisher: { "@id": `${site.url}/#organization` },
   };
 
   return (

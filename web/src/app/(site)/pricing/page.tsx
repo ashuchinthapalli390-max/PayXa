@@ -9,7 +9,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "PayXa Pricing — Transparent ₹0 Platform Fee",
+  title: { absolute: "PayXa Pricing — Transparent ₹0 Platform Fee" },
   description:
     "PayXa charges ₹0 platform fees on the V1 Free Starter plan. PayXa does not hold or settle funds, so there are no settlement commissions.",
   alternates: { canonical: `${site.url}/pricing` },
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "PayXa Pricing — Transparent ₹0 Platform Fee",
     description: "Proposed V1 Free Starter plan with ₹0 PayXa platform fee.",
     url: `${site.url}/pricing`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Pricing" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Pricing" }],
   },
 };
 

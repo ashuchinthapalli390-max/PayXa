@@ -6,7 +6,7 @@ import { DASHBOARD_URL } from "@/lib/dashboard-url";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "PayXa System Status & Service Health",
+  title: { absolute: "PayXa System Status & Service Health" },
   description:
     "Real-time operational status for PayXa services: Central API, Checkout, Webhook delivery, and Merchant Dashboard.",
   alternates: { canonical: `${site.url}/status` },
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
     title: "PayXa System Status & Service Health",
     description: "Live operational status of the PayXa payment automation platform.",
     url: `${site.url}/status`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa System Status" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa System Status" }],
   },
 };
 

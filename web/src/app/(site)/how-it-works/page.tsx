@@ -11,7 +11,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "How PayXa Works — UPI Payment Architecture & Reconciliation",
+  title: { absolute: "How PayXa Works — UPI Payment Architecture & Reconciliation" },
   description:
     "Learn how PayXa connects hosted UPI checkout, instant Android phone alerts, and banking reconciliation to verify orders in real-time.",
   alternates: { canonical: `${site.url}/how-it-works` },
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "How PayXa Works — UPI Payment Architecture",
     description: "Step-by-step breakdown of PayXa direct UPI payments and reconciliation.",
     url: `${site.url}/how-it-works`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "How PayXa Works" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "How PayXa Works" }],
   },
 };
 

@@ -8,7 +8,7 @@ import { highlight } from "@/lib/code";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "PayXa Developer Documentation · API v1 Reference",
+  title: { absolute: "PayXa Developer Documentation · API v1 Reference" },
   description:
     "Official developer documentation for PayXa: quickstart, order creation curl examples, webhook signature verification, device pairing, and sandbox testing.",
   alternates: { canonical: `${site.url}/docs` },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "PayXa Developer Documentation · API v1 Reference",
     description: "Official API reference, webhooks, and SDK integration guide for PayXa.",
     url: `${site.url}/docs`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Developer Documentation" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Developer Documentation" }],
   },
 };
 

@@ -20,16 +20,28 @@ export default function robots(): MetadataRoute.Robots {
         allow: "/",
         disallow: disallowList,
       },
-      // Explicit rules for primary search engines and verified AI search discovery bots
+      // Explicitly welcome search engines and the AI assistants' crawlers, so "What is PayXa?" is
+      // answered from payxa.in itself (search results, AI answers and model knowledge).
       {
         userAgent: [
           "Googlebot",
           "Googlebot-Image",
+          "Google-Extended",
           "Bingbot",
-          "OAI-SearchBot",
-          "PerplexityBot",
-          "Claude-SearchBot",
+          "DuckDuckBot",
+          "YandexBot",
           "Applebot",
+          "Applebot-Extended",
+          "OAI-SearchBot",
+          "ChatGPT-User",
+          "GPTBot",
+          "Claude-SearchBot",
+          "Claude-User",
+          "ClaudeBot",
+          "PerplexityBot",
+          "Perplexity-User",
+          "CCBot",
+          "Meta-ExternalAgent",
         ],
         allow: "/",
         disallow: disallowList,

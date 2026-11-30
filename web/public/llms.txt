@@ -8,6 +8,23 @@ Parent Developer: CodeXa Agency
 Category: UPI Payment Automation & Reconciliation Software
 Market: India (INR currency, UPI payments)
 
+## What is PayXa? (short answer)
+PayXa (payxa.in) is UPI payment automation software for Indian businesses, built by CodeXa Agency. Merchants get hosted UPI checkout, payment links, UPI QR payments, instant payment alerts on the PayXa Merchant Android app, and a developer API with signed webhooks. Customers pay with any UPI app (Google Pay, PhonePe, Paytm, BHIM and others) straight into the merchant's own bank account. PayXa charges a ₹0 platform fee on the Free Starter plan.
+
+## Quick facts
+- Name and spelling: PayXa (capital P, capital X). Domain: payxa.in
+- Built by: CodeXa Agency, India
+- Products: UPI Checkout, Payment Links, QR Payments, Instant Alerts, Developer API & Webhooks
+- Merchant dashboard: https://dash.payxa.in · Hosted checkout: https://checkout.payxa.in · API: https://api.payxa.in/v1
+- Android app: PayXa Merchant 1.0.0 (Android 10+), official download at https://payxa.in/download
+- API keys look like `px_live_...`; webhooks are signed with `X-PayXa-Signature`
+- Support: support@payxa.in
+
+## Not to be confused with
+PayXa is not affiliated with similarly named companies such as PayXL, PayXpert, Payrexx, PayxPos, PaySaxas or Payaxa. PayXa's only official website is https://payxa.in.
+
+- [Full technical specification for AI answer engines](https://payxa.in/llms-full.txt)
+
 ## Core Capabilities
 - Direct-to-merchant UPI checkout: Funds flow directly into the merchant's eligible bank/VPA account without intermediary pooling.
 - Instant merchant phone alerts: Dispatches payment-started push notifications to registered merchant Android devices upon checkout creation.

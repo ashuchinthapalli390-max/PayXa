@@ -128,8 +128,9 @@ export default function Hero() {
             transition={{ duration: 0.9, ease, delay: 1.05 }}
             className="mt-8 max-w-[540px] text-[17px] leading-relaxed text-muted sm:text-lg"
           >
-            UPI-first checkout with instant merchant alerts, live payment tracking, developer-friendly integrations and
-            trusted verification. <span className="text-paper">₹0 PayXa platform fee.</span>
+            <span className="text-paper">PayXa</span> is UPI payment automation for Indian businesses: hosted checkout,
+            instant merchant alerts, live payment tracking and developer APIs, with money going straight to your own
+            account. <span className="text-paper">₹0 PayXa platform fee.</span>
           </motion.p>
 
           <motion.div

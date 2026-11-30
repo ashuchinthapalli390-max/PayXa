@@ -9,7 +9,7 @@ import FinalCTA from "@/components/home/FinalCTA";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Platform Features — Complete UPI Automation Suite",
+  title: { absolute: "PayXa Platform Features — Complete UPI Automation Suite" },
   description:
     "Explore PayXa features: hosted UPI checkout, instant merchant phone alerts, shareable payment links, dynamic QR, developer APIs, and automatic reconciliation.",
   alternates: { canonical: `${site.url}/features` },
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     title: "PayXa Platform Features — Complete UPI Automation",
     description: "Hosted UPI checkout, instant merchant phone alerts, dynamic QR, and automated reconciliation.",
     url: `${site.url}/features`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Platform Features" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Platform Features" }],
   },
 };
 

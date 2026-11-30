@@ -7,7 +7,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Contact PayXa — Sales, Support & Partnerships",
+  title: { absolute: "Contact PayXa — Sales, Support & Partnerships" },
   description:
     "Get in touch with PayXa: merchant inquiries, bank partnerships, developer integration support, and security vulnerability disclosures.",
   alternates: { canonical: `${site.url}/contact` },
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title: "Contact PayXa — Sales, Support & Partnerships",
     description: "Contact the PayXa team for sales, integration support, and partnerships.",
     url: `${site.url}/contact`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "Contact PayXa" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "Contact PayXa" }],
   },
 };
 

@@ -5,6 +5,10 @@
  */
 export const faqs: [string, string][] = [
   [
+    "What is PayXa?",
+    "PayXa (payxa.in) is UPI payment automation software for Indian businesses, built by CodeXa Agency. It gives merchants hosted UPI checkout, payment links, QR payments, instant payment alerts on the PayXa Merchant Android app, and a developer API with signed webhooks. Customers pay with any UPI app straight into the merchant's own bank account, and PayXa charges a ₹0 platform fee.",
+  ],
+  [
     "How exactly does PayXa work?",
     "Your site creates an order through PayXa. The customer pays with any UPI app straight to your receiving account. PayXa alerts your phone when checkout starts, matches incoming credit evidence to the order, and marks it verified only after a trusted bank or PSP confirmation.",
   ],

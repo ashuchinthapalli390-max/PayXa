@@ -8,7 +8,7 @@ import { Reveal } from "@/components/fx/Reveal";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Official Brand Assets, Logo & Identity",
+  title: { absolute: "PayXa Official Brand Assets, Logo & Identity" },
   description:
     "Official brand assets, logos, color codes, spelling guidelines, and disambiguation details for PayXa, developed by CodeXa Agency.",
   alternates: { canonical: `${site.url}/brand` },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "PayXa Official Brand Assets & Guidelines",
     description: "Official logos, wordmarks, brand guidelines and identity for PayXa.",
     url: `${site.url}/brand`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Brand Media Kit" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Brand Media Kit" }],
   },
 };
 

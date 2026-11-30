@@ -14,7 +14,9 @@ export const site = {
   supportEmail: "support@payxa.in",
   logoUrl: "https://payxa.in/brand/payxa-lockup.png",
   iconUrl: "https://payxa.in/brand/payxa-mark.png",
-  ogImageUrl: "https://payxa.in/brand/payxa-og-card.png",
+  ogImageUrl: "https://payxa.in/brand/payxa-og-1200x630.png",
+  /** Official profiles of the same entity (schema.org sameAs). Add LinkedIn / X / YouTube here once they exist. */
+  sameAs: ["https://github.com/ashuchinthapalli390-max/PayXa"],
 };
 
 export type NavItem = { label: string; href: string; desc?: string };

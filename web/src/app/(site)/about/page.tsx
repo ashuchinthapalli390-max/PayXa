@@ -7,7 +7,7 @@ import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "About PayXa — Official Platform & Architecture",
+  title: { absolute: "About PayXa — Official Platform & Architecture" },
   description:
     "PayXa is built by CodeXa Agency to give Indian merchants, startups and developers a direct, transparent way to accept UPI and automate payment reconciliation.",
   alternates: { canonical: `${site.url}/about` },
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title: "About PayXa — Official Platform & Architecture",
     description: "Learn about PayXa direct UPI payment automation and reconciliation software developed by CodeXa Agency.",
     url: `${site.url}/about`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "About PayXa" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "About PayXa" }],
   },
 };
 

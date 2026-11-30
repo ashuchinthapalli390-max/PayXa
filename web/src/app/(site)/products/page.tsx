@@ -10,7 +10,7 @@ import { SpotlightCard } from "@/components/fx/Interactive";
 import { BreadcrumbJsonLd } from "@/components/seo/JsonLd";
 
 export const metadata: Metadata = {
-  title: "PayXa Products — Complete UPI Checkout Suite",
+  title: { absolute: "PayXa Products — Complete UPI Checkout Suite" },
   description:
     "Explore PayXa payment products: hosted UPI checkout, shareable payment links, dynamic QR payments, instant merchant companion alerts, and automated reconciliation.",
   alternates: { canonical: `${site.url}/products` },
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "PayXa Products — Complete UPI Checkout Suite",
     description: "Explore PayXa payment products: checkout, payment links, QR, and alerts.",
     url: `${site.url}/products`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Products" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Products" }],
   },
 };
 

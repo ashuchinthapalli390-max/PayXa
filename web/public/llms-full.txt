@@ -19,14 +19,14 @@ PayXa is payment software engineered by CodeXa Agency for Indian merchants, star
 
 ## 2. API Architecture (v1)
 - Base URL: `https://api.payxa.in/v1`
-- Authentication: `Authorization: Bearer pxa_live_...` or `pxa_test_...`
+- Authentication: `Authorization: Bearer px_live_...` (secret keys are created in the dashboard under Developers → API keys; legacy `px_test_...` keys are still accepted)
 - Safe Idempotency: All mutating requests accept `Idempotency-Key: <UUID>` header.
-- Webhook Signatures: Sent with `PayXa-Signature: t=<timestamp>,v1=<hmac_sha256_hex>` for tamper-proof validation.
+- Webhook Signatures: Sent with `X-PayXa-Signature: t=<timestamp>,v1=<hmac_sha256_hex>` for tamper-proof validation.
 
 ### Example Order Creation:
 ```bash
 curl -X POST https://api.payxa.in/v1/orders \
-  -H "Authorization: Bearer pxa_live_your_key" \
+  -H "Authorization: Bearer px_live_your_key" \
   -H "Idempotency-Key: 9b1deb4d-3b7d-4bad-9bdd-2b0d7b3dcb6d" \
   -H "Content-Type: application/json" \
   -d '{
@@ -69,12 +69,14 @@ export function verifyPayXaWebhook(payload: string, header: string, secret: stri
 | Merchant Dashboard | https://dash.payxa.in | Orders, devices, links, team access, and analytics |
 | Customer Checkout | https://checkout.payxa.in | Hosted payment screen displaying dynamic UPI QR and intent links |
 | Central Backend API | https://api.payxa.in | Public and merchant order processing and notification engine |
+| Merchant Android App | https://payxa.in/download | PayXa Merchant 1.0.0 for Android 10+, signed APK published on GitHub Releases |
 
 ---
 
 ## 4. Brand Disambiguation Statement
 PayXa (https://payxa.in) is NOT affiliated with:
 - "Payaxa" (a Sri Lankan DTH recharge portal on payaxa.lk).
+- Similarly named payment companies such as PayXL, PayXpert, Payrexx, PayxPos or PaySaxas.
 - Any social media accounts using variations like "Payxa Gauma" or similar TikTok channels.
 - Any unauthorized financial pooling or loan apps.
 PayXa is exclusively a payment automation software developed in India by CodeXa Agency.

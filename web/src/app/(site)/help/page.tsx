@@ -8,7 +8,7 @@ import { BreadcrumbJsonLd, FaqJsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "PayXa Help Center — FAQ, Setup & Merchant Support",
+  title: { absolute: "PayXa Help Center — FAQ, Setup & Merchant Support" },
   description:
     "Find answers on PayXa accounts, merchant app pairing, direct UPI payments, payment detection vs verification, and developer integrations.",
   alternates: { canonical: `${site.url}/help` },
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     title: "PayXa Help Center — FAQ & Merchant Support",
     description: "Find answers on PayXa accounts, merchant app pairing, direct UPI payments, and integrations.",
     url: `${site.url}/help`,
-    images: [{ url: `${site.url}/brand/payxa-lockup.png`, width: 1200, height: 630, alt: "PayXa Help Center" }],
+    images: [{ url: site.ogImageUrl, width: 1200, height: 630, alt: "PayXa Help Center" }],
   },
 };
 
