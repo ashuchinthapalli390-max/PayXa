@@ -11,7 +11,7 @@ const topics = [
   { icon: Smartphone, t: "Merchant app", d: "Pairing, permissions, diagnostics", href: "/download", k: "android app install pair device phone" },
   { icon: BellRing, t: "Alerts not arriving", d: "Battery optimisation, tokens, offline", href: "/docs#devices", k: "notification push alert sound battery offline" },
   { icon: Wallet, t: "Payments & review", d: "Detected vs verified, late, duplicates", href: "/how-it-works", k: "payment verified pending duplicate late upi" },
-  { icon: Code2, t: "Integrations", d: "API keys, webhooks, test mode", href: "/developers", k: "api key webhook sdk developer integration test" },
+  { icon: Code2, t: "Integrations", d: "API keys, webhooks, testing", href: "/developers", k: "api key webhook sdk developer integration test" },
   { icon: CreditCard, t: "Fees & refunds", d: "What PayXa charges and does not", href: "/pricing", k: "fee price cost refund charge gst tax" },
 ];
 

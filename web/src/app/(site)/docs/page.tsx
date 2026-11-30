@@ -30,7 +30,7 @@ const nav = [
 ];
 
 const createOrder = `curl https://api.payxa.in/v1/orders \\
-  -H "Authorization: Bearer pxa_test_..." \\
+  -H "Authorization: Bearer px_live_..." \\
   -H "Idempotency-Key: 7f9c..." \\
   -H "Content-Type: application/json" \\
   -d '{
@@ -88,8 +88,8 @@ export default function DocsPage() {
               PayXa <span className="text-gradient-red">Docs</span>
             </h1>
             <p className="mt-4 max-w-2xl text-[17px] text-muted">
-              Reference for the PayXa v1 REST API at <code className="text-paper">api.payxa.in</code>. Build in Test mode with{" "}
-              <code className="text-paper">pxa_test_</code> keys, then switch to live keys.
+              Reference for the PayXa v1 REST API at <code className="text-paper">api.payxa.in</code>. Authenticate with a{" "}
+              <code className="text-paper">px_live_</code> secret key from your server.
             </p>
 
             <div className="mt-14 space-y-20">
@@ -97,8 +97,8 @@ export default function DocsPage() {
                 <Prose>
                   <h2>Quickstart</h2>
                   <ul>
-                    <li>Create a PayXa account and open the dashboard in <strong>Test mode</strong>.</li>
-                    <li>Copy your <code className="text-paper">pxa_test_</code> secret key from Developers → API keys.</li>
+                    <li>Create a PayXa account and pair the PayXa Merchant app.</li>
+                    <li>Create a <code className="text-paper">px_live_</code> secret key under Developers → API keys. It is shown once.</li>
                     <li>Create an order from your backend, then open checkout with the session token.</li>
                     <li>Register a webhook endpoint and fulfil only on <code className="text-neon">payment.verified</code>.</li>
                   </ul>
@@ -160,8 +160,8 @@ export default function DocsPage() {
                 <Prose>
                   <h2>Testing</h2>
                   <p>
-                    Test mode can trigger checkout started, detected, verified, late payment, same-amount conflict and device offline
-                    events. Use the webhook tester to send any event to your endpoint.
+                    Test end to end with a ₹1 order: create it from your backend, pay it from your own UPI app and confirm your paired
+                    phone detects it. Developers → Webhooks in the dashboard lists every delivery to your endpoint with its HTTP result.
                   </p>
                 </Prose>
               </section>

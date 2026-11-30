@@ -60,7 +60,7 @@ export default function FinalCTA() {
             </h2>
             <motion.div style={reduce ? undefined : { opacity: rest, y: restY }}>
               <p className="mx-auto mt-6 max-w-xl text-[16px] text-white/85">
-                Create your free account in a minute with just your email. Build in Test mode, then go live once your business is verified.
+                Create your free account in a minute with just your email, pair your phone and start accepting UPI payments the same day.
               </p>
               <div className="mt-10 flex flex-wrap justify-center gap-3">
                 <Magnetic>

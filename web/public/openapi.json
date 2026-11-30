@@ -206,7 +206,7 @@
         "type": "apiKey",
         "in": "header",
         "name": "Authorization",
-        "description": "Bearer pxa_live_... or pxa_test_..."
+        "description": "Bearer px_live_... (legacy px_test_... keys are still accepted)"
       }
     },
     "schemas": {

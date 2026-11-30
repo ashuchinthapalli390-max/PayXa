@@ -62,7 +62,7 @@ export default function DevelopersPage() {
             Read the docs <ArrowRight size={14} />
           </Link>
           <Link href="#sandbox" className="btn btn-ghost">
-            <FlaskConical size={14} /> Sandbox
+            <FlaskConical size={14} /> Testing
           </Link>
         </div>
       </PageHero>
@@ -138,14 +138,14 @@ export default function DevelopersPage() {
         <div className="container-px grid gap-6 md:grid-cols-2">
           <Reveal>
             <div className="card h-full p-8">
-              <span className="chip !border-warn/40 !text-warn">Test mode</span>
-              <h3 className="mt-6 font-display text-2xl font-semibold uppercase">Sandbox</h3>
+              <span className="chip !border-warn/40 !text-warn">Testing</span>
+              <h3 className="mt-6 font-display text-2xl font-semibold uppercase">Test with ₹1</h3>
               <p className="mt-3 text-[15px] leading-relaxed text-muted">
-                Run checkouts, detections, verifications, late payments and same-amount conflicts end to end. Trigger any webhook
-                from the dashboard webhook tester. No real money ever moves.
+                Create a ₹1 order from your backend, pay it from your own UPI app and watch your paired phone detect it. Every
+                webhook delivery and its HTTP result is listed under Developers → Webhooks in the dashboard.
               </p>
               <div className="mt-6 font-mono text-[12px] text-dim">
-                Keys look like <span className="text-paper">pxa_test_…</span>
+                The money goes straight to your own account
               </div>
             </div>
           </Reveal>
@@ -154,11 +154,11 @@ export default function DevelopersPage() {
               <span className="chip !border-crimson/50 !text-neon">Live mode</span>
               <h3 className="mt-6 font-display text-2xl font-semibold uppercase">Production</h3>
               <p className="mt-3 text-[15px] leading-relaxed text-muted">
-                Unlocked after business verification, receiving-account ownership checks, device diagnostics and the applicable
-                partner and legal reviews.
+                Create a secret key in the dashboard under Developers → API keys. It is shown once, so store it in your server&apos;s
+                secrets and never in browser code.
               </p>
               <div className="mt-6 flex items-center gap-2 font-mono text-[12px] text-dim">
-                <KeyRound size={14} /> Keys look like <span className="text-paper">pxa_live_…</span>
+                <KeyRound size={14} /> Keys look like <span className="text-paper">px_live_…</span>
               </div>
             </div>
           </Reveal>

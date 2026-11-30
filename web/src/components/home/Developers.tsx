@@ -104,7 +104,7 @@ export default function Developers() {
             <div className="mt-10 grid grid-cols-2 gap-3 sm:max-w-md">
               {[
                 { href: "/docs", icon: BookOpen, label: "Read docs" },
-                { href: "/developers#sandbox", icon: FlaskConical, label: "Try sandbox" },
+                { href: "/developers#sandbox", icon: FlaskConical, label: "Testing guide" },
                 { href: "/developers#api", icon: Braces, label: "View API" },
                 { href: "/developers#webhooks", icon: Webhook, label: "Test webhook" },
               ].map((a, i) => (
